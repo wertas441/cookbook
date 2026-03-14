@@ -8,7 +8,7 @@ export default function Header() {
 
             <div className="flex items-center gap-3">
                 <a
-                    href="https://t.me/wertas441"
+                    href="https://t.me/idoorianGray"
                     target="_blank"
                     rel="noreferrer"
                     aria-label="Telegram"
