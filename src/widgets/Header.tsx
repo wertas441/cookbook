@@ -4,7 +4,7 @@ export default function Header() {
 
     return (
         <header className="flex items-center justify-between border-b border-stone-200 bg-paper/95 md:px-10 px-5 py-5">
-            <p className="font-display text-2xl text-primary">Cookbook by wertas441</p>
+            <p className="font-display text-xl sm:text-2xl text-primary">Cookbook by wertas441</p>
 
             <div className="flex items-center gap-3">
                 <a

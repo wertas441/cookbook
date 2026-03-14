@@ -1,34 +1,23 @@
-import {recipeNavigation} from "../shared";
+import {BrowserRouter, Routes, Route} from 'react-router-dom';
+import HomePage from "../pages/Home.tsx";
+import CreamyMushroomPaste from "../pages/CreamyMushroomPaste.tsx";
+import CurriedChicken from "../pages/CurriedСhicken.tsx";
+import PastaBolognese from "../pages/PastaBolognese.tsx";
+import RusticPotatoes from "../pages/RusticPotatoes.tsx";
 
 export default function App() {
 
     return (
-        <div className=" py-10 md:py-14">
-            <section>
-                <h1 className="section-title">
-                    Мой собственный сборник рецептов
-                </h1>
+        <BrowserRouter>
+            <Routes>
+                <Route path={`/`} element={ <HomePage /> } />
 
-                <p className="">
-                    Всем привет! В последнее время мне стала интересна кулинария, раньше я вообще никогда этим не увлекался и занимался,
-                    как и у большинства пацанов моим максимумом было сварить макароны и пожарить яйца. Сейчас я понял что кулинария это очень интересное и полезное занятие.
-                    Основные догматы моих рецептов - быстрота, относительная недороговизна, вкус, возможность потреблять такой рецепт на постоянной основе. Понятное дело
-                    какие то рецепты будут отходить от этих принципов, но в основном будут придерживаться их. Все рецепты ниже были протестированы мною и не один раз, поверьте если
-                    их смог приготовить такой рукожоп как я - вы точно справитесь)
-                </p>
-            </section>
-
-            <section className="mt-8 grid gap-4 md:grid-cols-2">
-                {recipeNavigation.map((recipe) => (
-                    <article key={recipe.id} className="recipe-card">
-                        <h2 className="font-display text-xl text-ink">{recipe.name}</h2>
-
-                        <a className="mt-4 inline-block text-sm font-medium" href={recipe.link}>
-                            Открыть рецепт
-                        </a>
-                    </article>
-                ))}
-            </section>
-        </div>
+                <Route path={`/creamy-mushroom-paste`} element={ <CreamyMushroomPaste /> } />
+                <Route path={`/curried-chicken`} element={ <CurriedChicken /> } />
+                <Route path={`/pasta-bolognese`} element={ <PastaBolognese /> } />
+                <Route path={`/rustic-potatoes`} element={ <RusticPotatoes /> } />
+                <Route path={`/sweet-and-sour-chicken`} element={ <CreamyMushroomPaste /> } />
+            </Routes>
+        </BrowserRouter>
     )
 }
