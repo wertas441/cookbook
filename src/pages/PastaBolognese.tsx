@@ -1,6 +1,7 @@
-import RecipeHeader from "../entities/RecipeHeader.tsx";
-import RecipeMainContent from "../entities/RecipeMainContent.tsx";
-import RecipeAdvises from "../entities/RecipeAdvises.tsx";
+import RecipeHeader from "../widgets/RecipeHeader.tsx";
+import RecipeMainContent from "../widgets/RecipeMainContent.tsx";
+import RecipeAdvises from "../widgets/RecipeAdvises.tsx";
+import {useLayoutEffect} from "react";
 
 const ingredients = [
     "Фарш говяжий - 450 г",
@@ -32,6 +33,10 @@ const tips = [
 ];
 
 export default function PastaBolognese() {
+
+    useLayoutEffect(() => {
+        document.title = "Паста Болоньезе | Мой сборник рецептов";
+    }, []);
 
     return (
         <div className="mx-auto w-full py-8 md:py-12">

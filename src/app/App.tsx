@@ -4,6 +4,7 @@ import CreamyMushroomPaste from "../pages/CreamyMushroomPaste.tsx";
 import CurriedChicken from "../pages/CurriedСhicken.tsx";
 import PastaBolognese from "../pages/PastaBolognese.tsx";
 import RusticPotatoes from "../pages/RusticPotatoes.tsx";
+import SweetAndSourChicken from "../pages/SweetAndSourChicken.tsx";
 
 export default function App() {
 
@@ -16,7 +17,7 @@ export default function App() {
                 <Route path={`/curried-chicken`} element={ <CurriedChicken /> } />
                 <Route path={`/pasta-bolognese`} element={ <PastaBolognese /> } />
                 <Route path={`/rustic-potatoes`} element={ <RusticPotatoes /> } />
-                <Route path={`/sweet-and-sour-chicken`} element={ <CreamyMushroomPaste /> } />
+                <Route path={`/sweet-and-sour-chicken`} element={ <SweetAndSourChicken /> } />
             </Routes>
         </BrowserRouter>
     )
