@@ -1,13 +1,12 @@
 import {Link} from "react-router-dom";
-import {ArrowLeft, Clock3} from "lucide-react";
+import {ArrowLeft} from "lucide-react";
 
 interface IProps {
     label: string;
     description: string;
-    time: string;
 }
 
-export default function RecipeHeader({label, description, time}: IProps) {
+export default function RecipeHeader({label, description}: IProps) {
 
     return (
         <>
@@ -17,6 +16,7 @@ export default function RecipeHeader({label, description, time}: IProps) {
                     text-sm text-stone-700 transition-all hover:border-primary hover:text-primary`}
             >
                 <ArrowLeft size={16} />
+
                 Назад к рецептам
             </Link>
 
@@ -28,20 +28,9 @@ export default function RecipeHeader({label, description, time}: IProps) {
                         {label}
                     </h1>
 
-                    <p className="mt-4 max-w-6xl text-sm leading-relaxed text-stone-700 md:text-base">
+                    <p className="mt-4 w-full text-sm leading-relaxed text-stone-700 md:text-base">
                         {description}
                     </p>
-                </div>
-
-                <div className="mt-6">
-                    <div className="rounded-xl border border-stone-200 bg-white/80 p-4">
-                        <p className="flex items-center gap-2 text-sm text-stone-500">
-                            <Clock3 size={16} />
-                            Время
-                        </p>
-
-                        <p className="mt-1 text-lg font-semibold text-ink">{time}</p>
-                    </div>
                 </div>
             </section>
         </>
